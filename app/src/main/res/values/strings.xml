@@ -1,0 +1,9 @@
+<resources>
+
+    <string name="app_name">本地搜题</string>
+
+    <string name="accessibility_description">
+        用于读取当前题目页面中的文字内容，仅用于本地题目识别。
+    </string>
+
+</resources>
